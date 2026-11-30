@@ -17,7 +17,7 @@ Le rapport contient **deux pages** :
 
 ### Page 1 — Vue d’ensemble des performances
 
-![Vue d'ensemble du tableau de bord](E-commerce Page 1.png)
+![Vue d'ensemble du tableau de bord](https://github.com/sarkvido/jennys-beauty-store-powerbi/blob/main/E-commerce%20Page%201.png)
 
 Cette page présente les principaux indicateurs de performance de la boutique :
 
