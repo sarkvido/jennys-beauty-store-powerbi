@@ -42,7 +42,7 @@ Le sélecteur d’années permet de filtrer l’ensemble des visualisations pour
 
 ### Page 2 — Analyse du profit
 
-![Analyse du profit avec arbre de décomposition](E-commerce Page 2.png)
+![Analyse du profit avec arbre de décomposition](https://github.com/sarkvido/jennys-beauty-store-powerbi/blob/main/E-commerce%20Page%202.png)
 
 Cette page utilise l’**arbre de décomposition Power BI** afin d’explorer le profit selon plusieurs niveaux géographiques :
 
