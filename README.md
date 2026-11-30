@@ -17,7 +17,7 @@ Le rapport contient **deux pages** :
 
 ### Page 1 — Vue d’ensemble des performances
 
-![Vue d'ensemble du tableau de bord](dashboard-page-1.png)
+![Vue d'ensemble du tableau de bord](E-commerce Page 1.png)
 
 Cette page présente les principaux indicateurs de performance de la boutique :
 
@@ -42,7 +42,7 @@ Le sélecteur d’années permet de filtrer l’ensemble des visualisations pour
 
 ### Page 2 — Analyse du profit
 
-![Analyse du profit avec arbre de décomposition](dashboard-page-2.png)
+![Analyse du profit avec arbre de décomposition](E-commerce Page 2.png)
 
 Cette page utilise l’**arbre de décomposition Power BI** afin d’explorer le profit selon plusieurs niveaux géographiques :
 
